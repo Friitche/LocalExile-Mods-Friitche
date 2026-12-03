@@ -34,7 +34,7 @@ recover by source, for the current fight (**Actual**) or for every fight since t
 ## Requirements
 
 - **LocalExile:** needs `Game.PlayerDamageDealtEvent`, `Game.PlayerHealedEvent` and `Game.PlayerSkillInfo`, added in
-  [LocalExile/LocalExile#PR](https://github.com/LocalExile/LocalExile/pulls). Until that change is in a release, the
+  [LocalExile/LocalExile#1883](https://github.com/LocalExile/LocalExile/pull/1883). Until that change is in a release, the
   meter works on a LocalExile checkout that has it.
 - **LECE (optional):** client SDK `>= 1.2.3 < 2.0.0` on 3.29.3c / 3.29.3d for the window. Without it, `/dps` prints the
   current fight in chat.
