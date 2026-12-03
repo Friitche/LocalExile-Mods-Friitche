@@ -1,0 +1,6 @@
+{
+  "version": 1,
+  "mods": [
+    { "id": "dpsmeter", "name": "DPS Meter", "description": "A WoW-style damage meter: a small movable, resizable window showing damage done by skill (in the gem's colour), damage taken by type with what was mitigated, and healing by source, for the current fight or in total, with DPS. /dps opens it.", "author": "Friitche", "version": "1.0.0", "compatibleClientVersions": ["0.7.1-beta"], "kind": "feature", "type": "project", "path": "mods/dpsmeter", "depends": ["Game"], "leagues": "all", "settings": false }
+  ]
+}
